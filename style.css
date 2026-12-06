@@ -169,3 +169,44 @@ footer.site .links a {
     display: block;
   }
 }
+
+/* progress table */
+table.progress {
+  border-collapse: collapse;
+  width: 100%;
+}
+table.progress th, table.progress td {
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  text-align: left;
+}
+table.progress th {
+  background-color: #eee;
+}
+
+/* carousel slides */
+.slides img {
+  width: 30%;
+  margin: 5px;
+  border: 1px solid #ccc;
+}
+.letter {
+  background-color: white;
+  font-family: Georgia, serif;
+}
+.cite {
+  font-size: 13px;
+  padding-left: 20px;
+  text-indent: -20px;
+}
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.artifact-img {
+  width: 100%;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
