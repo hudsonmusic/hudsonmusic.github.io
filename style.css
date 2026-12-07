@@ -89,6 +89,8 @@ h3 {
 .photo img {
   width: 180px;
   height: 220px;
+  object-fit: cover;
+  object-position: top;
 }
 .about::after {
   content: "";
@@ -170,19 +172,6 @@ footer.site .links a {
   }
 }
 
-/* progress table */
-table.progress {
-  border-collapse: collapse;
-  width: 100%;
-}
-table.progress th, table.progress td {
-  border: 1px solid #ccc;
-  padding: 6px 10px;
-  text-align: left;
-}
-table.progress th {
-  background-color: #eee;
-}
 
 /* carousel slides */
 .slides img {
@@ -209,4 +198,10 @@ details summary {
   width: 100%;
   border: 1px solid #ccc;
   margin-bottom: 10px;
+}
+
+/* text blocks: blank line = new paragraph */
+.text {
+  white-space: pre-line;
+  margin: 1em 0;
 }
